@@ -1,2 +1,2 @@
 # Sec-11-Group-7-Hotel-management-System-
-.
+This is a simple Hotel Management System built using Python. It allows users to view available rooms, book a room, and manage check-in and check-out. The system automatically calculates the total bill based on the number of days stayed. It also updates room status between available and booked. The project uses object-oriented programming and the datetime module for time tracking. It runs in the terminal and stores data only during execution.
